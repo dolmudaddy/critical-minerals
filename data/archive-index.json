@@ -1,7 +1,24 @@
 {
-  "total_weeks": 34,
-  "latest_week": "2026-11-23",
+  "total_weeks": 35,
+  "latest_week": "2026-11-30",
   "weeks": [
+    {
+      "week_of": "2026-11-30",
+      "filename": "week-2026-11-30.json",
+      "total_cards": 12,
+      "category_counts": {
+        "policy_market": 4,
+        "supply_chain": 8
+      },
+      "top_tags": [
+        "희토류",
+        "핵심광물",
+        "인도",
+        "텅스텐",
+        "갈륨·게르마늄·안티몬"
+      ],
+      "generated_at": "2026-11-30T03:53:51.299501+00:00"
+    },
     {
       "week_of": "2026-11-23",
       "filename": "week-2026-11-23.json",
