@@ -1,7 +1,25 @@
 {
-  "total_weeks": 35,
-  "latest_week": "2026-11-30",
+  "total_weeks": 36,
+  "latest_week": "2026-12-07",
   "weeks": [
+    {
+      "week_of": "2026-12-07",
+      "filename": "week-2026-12-07.json",
+      "total_cards": 12,
+      "category_counts": {
+        "policy_market": 4,
+        "exploration_tech": 2,
+        "supply_chain": 6
+      },
+      "top_tags": [
+        "핵심광물",
+        "리튬",
+        "니켈",
+        "리튬·코발트·니켈",
+        "에너지전환·공급망안보"
+      ],
+      "generated_at": "2026-12-07T03:57:26.003887+00:00"
+    },
     {
       "week_of": "2026-11-30",
       "filename": "week-2026-11-30.json",
