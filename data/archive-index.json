@@ -1,7 +1,25 @@
 {
-  "total_weeks": 37,
-  "latest_week": "2026-12-14",
+  "total_weeks": 38,
+  "latest_week": "2026-12-21",
   "weeks": [
+    {
+      "week_of": "2026-12-21",
+      "filename": "week-2026-12-21.json",
+      "total_cards": 12,
+      "category_counts": {
+        "policy_market": 8,
+        "discovery": 1,
+        "supply_chain": 3
+      },
+      "top_tags": [
+        "핵심광물",
+        "리튬",
+        "미국",
+        "희토류",
+        "핵심광물 공급망"
+      ],
+      "generated_at": "2026-12-21T01:46:48.724210+00:00"
+    },
     {
       "week_of": "2026-12-14",
       "filename": "week-2026-12-14.json",

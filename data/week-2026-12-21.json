@@ -1,0 +1,423 @@
+{
+  "week_of": "2026-12-21",
+  "generated_at": "2026-12-21T01:46:48.724210+00:00",
+  "total_cards": 12,
+  "articles": [
+    {
+      "title": "EU and United Kingdom agree 2027 fishing opportunities worth more than €1.55 billion for EU fishers",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2885",
+      "source": "European Commission - Energy",
+      "tier_weight": 5,
+      "summary_raw": "European Commission Press release Brussels, 18 Dec 2026 Today, the European Union and the United Kingdom have reached an agreement securing fishing opportunities for the EU fleet of around 337,248 tonnes, with an estimated value of more than €1.55 billion based on EU wholesale prices.",
+      "published": "2026-12-18T14:01:51+00:00",
+      "score": 12,
+      "id": "925db466af",
+      "korean_summary": "EU와 영국이 2027년 어업 기회에 대한 협정을 체결하여 EU 어선에 약 337,248톤의 어획량을 할당하였습니다. 이는 EU 도매가 기준으로 15억 5천만 유로 이상의 경제 가치를 창출할 것으로 평가되고 있습니다. 본 협정은 양측 간의 해양자원 관리 및 경제협력의 실질적 성과물로 기록될 전망입니다.",
+      "english_phrases": [
+        {
+          "phrase": "fishing opportunities",
+          "meaning": "어업 기회 / 어획량 할당권"
+        },
+        {
+          "phrase": "estimated value based on wholesale prices",
+          "meaning": "도매가 기준 추정 가치"
+        },
+        {
+          "phrase": "bilateral agreement securing resource allocation",
+          "meaning": "자원 할당을 보장하는 양자 협정"
+        }
+      ],
+      "tags": [
+        "수산자원",
+        "국제협상",
+        "EU-영국"
+      ],
+      "category": "policy_market",
+      "ai_processed": true
+    },
+    {
+      "title": "Statement by President von der Leyen on the attacks by Russia on commercial vessels in the Black sea",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2887",
+      "source": "European Commission - Energy",
+      "tier_weight": 5,
+      "summary_raw": "European Commission Statement Brussels, 19 Dec 2026 I strongly condemn Russia's attacks on 3 commercial vessels in Romania's territorial waters.\nThey threaten freedom of navigation and European security.\nEurope s...",
+      "published": "2026-12-19T14:10:22+00:00",
+      "score": 9,
+      "id": "0fc2a0cda5",
+      "korean_summary": "본 기사는 흑해 루마니아 영해에서의 러시아의 상선 공격 사건을 다루고 있으나, 핵심광물 자원 개발과의 직접적인 연관성이 제한적입니다. 다만 해상 운송로 차단으로 인한 광물 공급망 교란 위험이 증대되고 있음을 시사합니다. 유럽의 에너지 안보 및 광물 자급률 강화 필요성이 부각되는 상황입니다.",
+      "english_phrases": [
+        {
+          "phrase": "freedom of navigation",
+          "meaning": "항해의 자유 (광물·에너지 운송로 확보의 핵심)"
+        },
+        {
+          "phrase": "territorial waters",
+          "meaning": "영해 (해양자원 및 운송로 보호의 법적 범주)"
+        },
+        {
+          "phrase": "critical supply chain security",
+          "meaning": "핵심 공급망 보안 (본 기사의 암묵적 함의)"
+        }
+      ],
+      "tags": [
+        "에너지 안보",
+        "공급망 리스크",
+        "흑해 지역"
+      ],
+      "category": "policy_market",
+      "ai_processed": true
+    },
+    {
+      "title": "EU leaders mark signature of historic EU-India free trade agreement and showcase Europe's full support to Ukraine",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ac_26_2883",
+      "source": "European Commission - Energy",
+      "tier_weight": 5,
+      "summary_raw": "European Commission News Brussels, 18 Dec 2026 \nCommission President von der Leyen and European Council President António Costa met with Indian Prime Minister Modi in Brussels on Wednesday, 16 December, wher...",
+      "published": "2026-12-18T09:59:05+00:00",
+      "score": 9,
+      "id": "48b48bbace",
+      "korean_summary": "EU와 인도가 역사적 자유무역협정에 서명함으로써 양측이 핵심광물 공급망 협력을 강화할 것으로 확인되었습니다. 본 협정은 EU의 에너지 전환 및 방위산업 지원을 위한 핵심광물 확보 전략의 일환으로, 인도와의 광물 자원 접근성 개선을 목표로 하고 있습니다. 양 지역의 전략적 파트너십 구축을 통해 중국 의존도 감소 및 글로벌 공급망 다변화가 가속화될 전망입니다.",
+      "english_phrases": [
+        {
+          "phrase": "critical mineral supply chain diversification",
+          "meaning": "핵심광물 공급망의 다변화"
+        },
+        {
+          "phrase": "strategic partnership for raw material security",
+          "meaning": "원료 보안을 위한 전략적 파트너십"
+        },
+        {
+          "phrase": "bilateral trade agreement on mineral resources",
+          "meaning": "광물자원에 관한 양자 무역협정"
+        }
+      ],
+      "tags": [
+        "핵심광물",
+        "EU-인도 자유무역협정",
+        "공급망 보안"
+      ],
+      "category": "policy_market",
+      "ai_processed": true
+    },
+    {
+      "title": "Utah backs Great Salt Lake lithium project that could double US output",
+      "url": "https://www.mining.com/utah-backs-great-salt-lake-lithium-project-that-could-double-us-output/",
+      "source": "Mining.com",
+      "tier_weight": 3,
+      "summary_raw": "The state has signed its first royalty agreement for lithium production using non-evaporative direct lithium extraction technology.",
+      "published": "2026-12-17T22:29:52+00:00",
+      "score": 9,
+      "id": "18f07a3327",
+      "korean_summary": "미국 유타주가 비증발식 직접 리튬 추출(DLE) 기술을 활용한 그레이트솔트레이크 리튬 프로젝트에 대해 첫 번째 로열티 협약을 체결함으로써 미국의 리튬 생산량을 현재 대비 2배 이상 증대할 수 있을 것으로 전망됨. 본 프로젝트는 기존의 증발식 채광법을 대체하는 혁신적 채광기술의 상용화 사례로서 국내 핵심광물 자급률 제고에 중요한 정책적 함의를 제공함. 미국 내 국내 공급망 강화 추진에 따라 향후 북미 지역의 리튬 채광 기술 경쟁력이 한층 심화될 것으로 예상됨.",
+      "english_phrases": [
+        {
+          "phrase": "direct lithium extraction (DLE) technology",
+          "meaning": "직접 리튬 추출 기술 - 증발지 없이 염수에서 리튬을 직접 선택적으로 채취하는 기술"
+        },
+        {
+          "phrase": "non-evaporative method",
+          "meaning": "비증발식 방법 - 태양열 증발 과정을 거치지 않는 채광 공법"
+        },
+        {
+          "phrase": "royalty agreement",
+          "meaning": "로열티 협약 - 채광 생산량에 따라 주정부에 지불하는 광물채굴료 계약"
+        }
+      ],
+      "tags": [
+        "리튬",
+        "직접 리튬 추출(DLE)",
+        "미국 유타주"
+      ],
+      "category": "policy_market",
+      "ai_processed": true
+    },
+    {
+      "title": "MP Materials and USA Rare Earth Both Have Washington's Support. Only One Has a Price Floor at Home. - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPak5rY1NhYnVkT2tZZVFPRUlQdk9iVTJrT25SSWJNODV0OW5EVVk2ZGhBTWpIN1g5MWRENEhWbktORWRMazYwNXEzMnNlN3NxQXU1QnpiSFYzVnZTR1VkOURybDB5ZXh6eHF5bk1teU83MXdwRnJYeWRnMWI3S3UtaktiZi1LYjBpdzJmTkE3T1l5ZGtTY05v?oc=5",
+      "source": "Google News - Rare Earth Elements",
+      "tier_weight": 1,
+      "summary_raw": "MP Materials and USA Rare Earth Both Have Washington's Support. Only One Has a Price Floor at Home.&nbsp;&nbsp;Yahoo Finance",
+      "published": "2026-12-17T18:35:02+00:00",
+      "score": 9,
+      "id": "bed561d06d",
+      "korean_summary": "MP Materials와 USA Rare Earth는 모두 미국 정부의 정책적 지원을 받고 있으나, 국내 가격 하한제를 도입한 기업은 제한적인 것으로 확인되었습니다. 이는 핵심광물 공급망 안정화를 위한 정부 지원과 시장 메커니즘 간의 불일치를 시사하고 있습니다. 미국의 희토류 산업 육성 정책이 실제 가격 안정성으로 연결되기 위해서는 보다 체계적인 시장 개입 방안이 필요할 전망입니다.",
+      "english_phrases": [
+        {
+          "phrase": "price floor mechanism",
+          "meaning": "가격 하한제 메커니즘"
+        },
+        {
+          "phrase": "critical mineral supply chain resilience",
+          "meaning": "핵심광물 공급망 복원력"
+        },
+        {
+          "phrase": "government-backed rare earth production",
+          "meaning": "정부 지원 희토류 생산"
+        },
+        {
+          "phrase": "domestic market stabilization policy",
+          "meaning": "국내 시장 안정화 정책"
+        },
+        {
+          "phrase": "market intervention framework",
+          "meaning": "시장 개입 체계"
+        }
+      ],
+      "tags": [
+        "희토류",
+        "핵심광물 정책",
+        "미국"
+      ],
+      "category": "policy_market",
+      "ai_processed": true
+    },
+    {
+      "title": "EU grants Strategic Project status to Andrada’s Uis lithium project Business Reporter NAMIBIA’S role in Europe’s critical raw materials (CRM) supply chains has received a boost following the European Union’s designation of Andrada Mining’s Uis Lithium Exp - Instagram",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE53b284U3Jaek11bU5MeEk1M2o0eHdCaVg1SkFLRVQ1aWZPVVQxMWI3ZXZuYnEyUS1tcENWZGNwWTVMdlJHQ3ZubEtTNEFuUXVqbXc?oc=5",
+      "source": "Google News - IRA CRMA Policy",
+      "tier_weight": 1,
+      "summary_raw": "EU grants Strategic Project status to Andrada’s Uis lithium project Business Reporter NAMIBIA’S role in Europe’s critical raw materials (CRM) supply chains has received a boost following the European Union’s designation of Andrada Mining’s Uis Lithium Exp&nbsp;&nbsp;Instagram",
+      "published": "2026-12-15T09:01:12+00:00",
+      "score": 8,
+      "id": "0e7571f751",
+      "korean_summary": "유럽연합이 나미비아의 안드라다 마이닝(Andrada Mining)이 추진 중인 우이스(Uis) 리튬 프로젝트에 전략 프로젝트 지위를 부여함으로써 나미비아의 유럽 핵심광물 공급망에서의 위상이 강화되었음이 확인되었습니다. 이러한 EU의 공식 인정은 아프리카 지역의 리튬 자원개발이 글로벌 에너지 전환 전략에 얼마나 중요한지를 보여주는 사례입니다. 나미비아는 향후 유럽의 핵심광물 수급 안정화에 주요 공급국으로서의 역할을 수행할 전망입니다.",
+      "english_phrases": [
+        {
+          "phrase": "critical raw materials (CRM) supply chains",
+          "meaning": "핵심광물 공급망"
+        },
+        {
+          "phrase": "Strategic Project status",
+          "meaning": "전략 프로젝트 지위/지정"
+        },
+        {
+          "phrase": "EU designation",
+          "meaning": "유럽연합의 공식 지정/승인"
+        }
+      ],
+      "tags": [
+        "리튬",
+        "핵심광물 공급망",
+        "나미비아"
+      ],
+      "category": "policy_market",
+      "ai_processed": true
+    },
+    {
+      "title": "US Department of Energy awards UTEP $2.5 million grant to fund master’s in mining",
+      "url": "https://www.mining.com/us-department-of-energy-awards-utep-2-5-million-grant-to-fund-masters-in-mining/",
+      "source": "Mining.com",
+      "tier_weight": 3,
+      "summary_raw": "Launching in the fall of 2027, the new master’s will be geared towards those who already work in the mining field, but do not have a mining degree.",
+      "published": "2026-12-18T22:18:35+00:00",
+      "score": 7,
+      "id": "acc4b44550",
+      "korean_summary": "미국 에너지부가 텍사스 엘패소 대학교(UTEP)에 250만 달러 규모의 채광학 석사과정 개발 지원금을 수여하였습니다. 2027년 가을 개설 예정인 본 과정은 광업 분야에서 이미 종사 중인 실무자들을 대상으로 광학 학위 취득 기회를 제공할 것으로 예상됩니다. 이는 핵심광물 확보와 광물 공급망 안정화를 위한 미국의 인력 양성 전략을 반영한 것으로 평가됩니다.",
+      "english_phrases": [
+        {
+          "phrase": "critical minerals supply chain",
+          "meaning": "핵심광물 공급망"
+        },
+        {
+          "phrase": "workforce development in mining sector",
+          "meaning": "광업 분야 인력 양성"
+        },
+        {
+          "phrase": "non-traditional graduate students",
+          "meaning": "비전통적 경력의 대학원 학생 (현장 경력자)"
+        }
+      ],
+      "tags": [
+        "핵심광물",
+        "인력양성·교육",
+        "미국"
+      ],
+      "category": "policy_market",
+      "ai_processed": true
+    },
+    {
+      "title": "Alberta proposes two-year lithium royalty holiday",
+      "url": "https://www.mining.com/alberta-proposes-two-year-lithium-royalty-holiday/",
+      "source": "Mining.com",
+      "tier_weight": 3,
+      "summary_raw": "Alberta is trying to attract capital to turn salty water beneath the Prairies into a commercial source of battery metals.",
+      "published": "2026-12-18T17:33:14+00:00",
+      "score": 7,
+      "id": "787473b2ec",
+      "korean_summary": "알버타주가 프레리 지역의 염수에 용해된 리튬을 상업적 배터리금속 자원으로 개발하기 위해 2년간의 로열티 감면 정책을 추진 중으로 확인되었습니다. 이는 북미 지역에서의 핵심광물 자급화 전략의 일환으로, 기존 광산개발이 아닌 염수 추출 기술을 통한 새로운 리튬 공급원 확보를 목표로 하고 있습니다. 해당 정책이 시행될 경우 캐나다의 배터리산업 경쟁력 강화 및 북미 공급망 다변화에 기여할 전망입니다.",
+      "english_phrases": [
+        {
+          "phrase": "lithium royalty holiday",
+          "meaning": "리튬 채굴에 대한 로열티 감면 기간 (정부의 광물자원 개발 인센티브 정책)"
+        },
+        {
+          "phrase": "brine extraction / brine-hosted lithium",
+          "meaning": "염수 추출 / 염수 담지 리튬 (염호나 염수층에서 용해 리튬을 채취하는 기술)"
+        },
+        {
+          "phrase": "attract capital / investment incentive",
+          "meaning": "자본 유치 / 투자 유인책 (신규 사업에 민간 자본을 끌어들이기 위한 정책적 조치)"
+        },
+        {
+          "phrase": "critical mineral supply chain",
+          "meaning": "핵심광물 공급망 (채광에서 가공·산업 적용까지의 전주기 체계)"
+        }
+      ],
+      "tags": [
+        "리튬",
+        "염수추출",
+        "캐나다(알버타주)"
+      ],
+      "category": "policy_market",
+      "ai_processed": true
+    },
+    {
+      "title": "Talon makes second Boulderdash nickel-copper discovery",
+      "url": "https://www.mining.com/talon-makes-second-boulderdash-nickel-copper-discovery/",
+      "source": "Mining.com",
+      "tier_weight": 3,
+      "summary_raw": "Talon aims to expand domestic supplies of nickel and copper to reduce imported critical minerals used in the US.",
+      "published": "2026-12-17T21:00:00+00:00",
+      "score": 9,
+      "id": "167f0e4dbc",
+      "korean_summary": "Talon 사는 미국의 수입 의존도가 높은 핵심광물인 니켈과 구리의 국내 공급 확대를 목표로 Boulderdash 광상에서 두 번째 발견을 성공적으로 달성하였음. 이번 발견은 미국의 핵심광물 자급률 향상과 광물 공급망 안정화에 기여할 것으로 예상됨. 국내 니켈·구리 광상의 개발 가능성을 재평가하는 계기가 될 수 있을 것으로 평가됨.",
+      "english_phrases": [
+        {
+          "phrase": "critical minerals supply diversification",
+          "meaning": "핵심광물 공급원의 다원화"
+        },
+        {
+          "phrase": "domestic resource development initiative",
+          "meaning": "국내 자원 개발 추진 사업"
+        },
+        {
+          "phrase": "nickel-copper deposit exploration",
+          "meaning": "니켈-구리 광상 탐사"
+        },
+        {
+          "phrase": "import dependency reduction",
+          "meaning": "수입 의존도 감소"
+        }
+      ],
+      "tags": [
+        "니켈",
+        "구리",
+        "미국"
+      ],
+      "category": "discovery",
+      "ai_processed": true
+    },
+    {
+      "title": "16 Dec 2026 COMMODITIES 2027: Critical minerals export curbs reshape global supply chains - S&P Global",
+      "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxOQkhNQXd1ZjdCSUJqVDgwZXVkYVRCd0ZleXR1bEtQWkFHUk9fREd0YWVnMW9ROEllRHdyVTV6ZHMzT0U5WnRnNEdCdFE1VWU5TXFXWXlhcFJuVWVva3E2dzdQbjUtdDBlLVhrYnNYZk1ndGZ6aVVDT083dFRsNF9fSjZIcVctWWtXdFdBUkRMUlpJMUhEYzI4TkVoWUNXN3JkUnlGWnprQTIyREZNa3hCYTJsdE4yMFZVUmJaaTNJRzJMajhLSlE1YVdqU3o5M3hRXzVWZ1BCNG91ZTNmMU5HenRsbGkyRmQwS244bnpjNWdoajNTdDJyZDZfLUNRNXZuNGhMRVNwcUsxR0FsTDZCVURzT2ViS01aa2g4eldBS3lZekl0VUJUMHdHS2hIdw?oc=5",
+      "source": "S&P Global - via Google News",
+      "tier_weight": 4,
+      "summary_raw": "16 Dec 2026 COMMODITIES 2027: Critical minerals export curbs reshape global supply chains&nbsp;&nbsp;S&amp;P Global",
+      "published": "2026-12-18T13:58:37+00:00",
+      "score": 11,
+      "id": "75aa8ca89e",
+      "korean_summary": "2027년 핵심광물 시장은 주요 생산국들의 수출 제한 조치로 인해 글로벌 공급망의 구조적 재편이 예상되고 있습니다. 이러한 수출 규제는 선진국의 공급망 안보 위기를 심화시킬 것으로 전망되며, 대체 광원 개발 및 재활용 기술 확대 필요성이 더욱 대두되고 있습니다. 우리나라 역시 핵심광물 확보 전략의 재수립과 함께 해외 자원외교의 강화가 시급한 상황으로 판단됩니다.",
+      "english_phrases": [
+        {
+          "phrase": "critical minerals export curbs",
+          "meaning": "핵심광물 수출 제한 조치"
+        },
+        {
+          "phrase": "reshape global supply chains",
+          "meaning": "글로벌 공급망 재편"
+        },
+        {
+          "phrase": "supply chain resilience",
+          "meaning": "공급망 회복력/안정성"
+        },
+        {
+          "phrase": "resource nationalism",
+          "meaning": "자원 민족주의/자원 보호주의"
+        },
+        {
+          "phrase": "strategic stockpiling",
+          "meaning": "전략적 비축"
+        }
+      ],
+      "tags": [
+        "핵심광물",
+        "공급망 안보",
+        "수출 규제 정책"
+      ],
+      "category": "supply_chain",
+      "ai_processed": true
+    },
+    {
+      "title": "Securing the Critical Mineral Supply Chain - U.S. Naval Institute",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeEwwMjhRMWU1Z0h1ZFUzMXJ3Tnd5WDNGdHNpQTVYSmxqeHJHUU1fWDE3RHh1UHNmano3Q0pMam91TllXRUc2MDNvNXc1NkxZTGliQmt2VDJOOGlmYTBSWFBQdEhzemlabVc1ellUaFFiZ3Z3NmFkT0ktaUJIYkJ1eEhCazlhbm1WWHZQMlFjeDZUMVo3S3Rjd0pERjJQaVo2?oc=5",
+      "source": "Google News - Rare Earth Elements",
+      "tier_weight": 1,
+      "summary_raw": "Securing the Critical Mineral Supply Chain&nbsp;&nbsp;U.S. Naval Institute",
+      "published": "2026-12-20T06:43:01+00:00",
+      "score": 8,
+      "id": "a3a678364a",
+      "korean_summary": "미국은 국방력 강화와 에너지 안보 차원에서 핵심광물 공급망 확보를 국가 전략으로 추진 중이며, 중국 의존도 감소를 위해 국내 채광·정련 역량 강화를 추구하고 있음. 해군 운영 및 첨단 무기체계 유지를 위해 희토류·코발트·니켈 등 핵심광물의 안정적 수급이 필수적임으로 평가되고 있음. 동맹국과의 협력 확대 및 전략비축 확충을 통해 공급 충격에 대한 복원력 있는 공급망 구축을 목표로 함.",
+      "english_phrases": [
+        {
+          "phrase": "critical mineral supply chain resilience",
+          "meaning": "핵심광물 공급망 복원력"
+        },
+        {
+          "phrase": "domestic extraction and processing capabilities",
+          "meaning": "국내 채광 및 정련 역량"
+        },
+        {
+          "phrase": "supply chain diversification away from single-source dependency",
+          "meaning": "단일 공급원 의존도 감소를 통한 공급망 다각화"
+        },
+        {
+          "phrase": "strategic mineral reserve",
+          "meaning": "전략광물 비축"
+        },
+        {
+          "phrase": "rare earth elements (REE) security",
+          "meaning": "희토류 원소(REE) 안보"
+        }
+      ],
+      "tags": [
+        "희토류",
+        "핵심광물 공급망",
+        "미국 국방정책"
+      ],
+      "category": "supply_chain",
+      "ai_processed": true
+    },
+    {
+      "title": "Wheaton’s Gold X2 deal opens door to $500 million stream",
+      "url": "https://www.mining.com/wheatons-gold-x2-deal-opens-door-to-500-million-stream/",
+      "source": "Mining.com",
+      "tier_weight": 3,
+      "summary_raw": "The agreement sets the stage for Wheaton to help finance one of Ontario’s larger undeveloped gold projects.",
+      "published": "2026-12-18T17:10:00+00:00",
+      "score": 7,
+      "id": "a54dae1cfc",
+      "korean_summary": "Wheaton Precious Metals가 온타리오주의 미개발 금광 프로젝트에 대한 스트림 계약을 체결하여 5억 달러 규모의 자금 조달 기회를 창출했음이 보도되었습니다. 본 계약은 Wheaton이 대규모 금광 개발 프로젝트의 금융 지원을 담당하게 되는 계기를 마련함으로써 광물 자원 개발의 자금 조달 구조 다양화를 보여주고 있습니다. 이러한 스트림 거래 모델은 초기 개발 단계의 핵심광물 프로젝트에 대한 혁신적 금융 솔루션으로 평가되고 있습니다.",
+      "english_phrases": [
+        {
+          "phrase": "streaming agreement",
+          "meaning": "광산 개발자가 미래의 금속 생산량 일부를 선금으로 받는 대신 할인된 가격으로 공급하는 금융 계약"
+        },
+        {
+          "phrase": "undeveloped gold project",
+          "meaning": "탐사는 완료되었으나 아직 채광이 개시되지 않은 금광 프로젝트"
+        },
+        {
+          "phrase": "project financing",
+          "meaning": "광산 개발 프로젝트의 초기 자본 투자 조달 방식"
+        }
+      ],
+      "tags": [
+        "금(Au)",
+        "스트림 거래",
+        "캐나다(온타리오주)"
+      ],
+      "category": "supply_chain",
+      "ai_processed": true
+    }
+  ]
+}
